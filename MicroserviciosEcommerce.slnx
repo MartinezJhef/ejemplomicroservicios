@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+    <Project Path="src/ClienteService/ClienteService.csproj" />
+    <Project Path="src/PedidoService/PedidoService.csproj" />
+    <Project Path="src/ProductoService/ProductoService.csproj" />
+  </Folder>
+</Solution>
